@@ -32,7 +32,7 @@ class Maxwell
       end
 
       def sp_index
-        Maxwell::UserAgent::INDEXES.select {
+        Maxwell::UserAgent::INDEXES.select { |index|
           Woothee.parse(Maxwell::UserAgent::AGS[index])[:category] == :smartphone
         }.sample
       end
